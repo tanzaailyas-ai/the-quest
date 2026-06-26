@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Trial of Reflection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="torch left-torch">🔥</div>
+
+<div class="torch right-torch">🔥</div>
+
+<div class="quest-scroll">
+
+<h1>TRIAL OF REFLECTION</h1>
+
+<p>
+A mirror stands before you.
+</p>
+
+<p>
+Its surface is covered in strange markings.
+</p>
+
+<hr>
+
+<div class="mirror">
+    <div class="mirror-text" id="mirrorText">
+        The reflection is unclear.
+    </div>
+</div>
+
+<p>
+01001110 01101111 01110100 01101000
+</p>
+
+<p>
+01101001 01101110 01100111
+</p>
+
+<p>
+00100000
+</p>
+
+<p>
+01110111 01100001 01110011
+</p>
+
+<p>
+00100000
+</p>
+
+<p>
+01101100 01101111 01110011 01110100
+</p>
+
+<hr>
+
+<p>
+What does the mirror reveal?
+</p>
+
+<label>
+<input type="radio" name="answer" value="wrong">
+Everything was lost.
+</label>
+
+<br><br>
+
+<label>
+<input type="radio" name="answer" value="correct">
+Nothing was lost.
+</label>
+
+<br><br>
+
+<label>
+<input type="radio" name="answer" value="wrong">
+This is the end.
+</label>
+
+<br><br>
+
+<button class="quest-button" onclick="checkAnswer()">
+Reveal Reflection
+</button>
+
+<div id="result" style="display:none;">
+
+<br>
+
+<h2>Nothing was lost.</h2>
+
+<p>
+📜 Fragment II Acquired
+</p>
+
+</div>
+
+<br><br>
+
+<a href="tavern.html" class="quest-button">
+Return to the Tavern
+</a>
+
+</div>
+
+<script>
+
+function checkAnswer() {
+
+let selected =
+document.querySelector('input[name="answer"]:checked');
+
+if(selected && selected.value === "correct") {
+
+document.getElementById("result").style.display = "block";
+
+document.getElementById("mirrorText").innerHTML =
+"Nothing<br>was lost.";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
